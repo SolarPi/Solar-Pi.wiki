@@ -31,3 +31,6 @@
     * Start Programming
     * Languages
     * Python Guides
+
+**CHM Viewer:**
+`sudo apt-get install kchmviewer`
