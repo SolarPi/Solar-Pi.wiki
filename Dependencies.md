@@ -32,5 +32,9 @@
     * Languages
     * Python Guides
 
-**CHM Viewer:**
-`sudo apt-get install kchmviewer`
+**mkdocs:**
+1. `sudo pip3 install mkdocs`
+2. `sudo pip3 install mkdocs-material`
+3. `cd /usr/local/bin/Solar Pi/Docs`
+4. `mkdocs serve`
+5. Go to 127.0.0.1:8000
