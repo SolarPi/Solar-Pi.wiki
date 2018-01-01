@@ -38,3 +38,13 @@
 3. `cd /usr/local/bin/Solar Pi/Docs`
 4. `mkdocs serve`
 5. Go to 127.0.0.1:8000
+
+**PyInstaller (only to build certain applications)**
+**To Install:**
+1. `wget https://github.com/pyinstaller/pyinstaller/releases/download/v3.1/PyInstaller-3.1.zip`
+2. `unzip PyInstaller-3.1.zip`
+3. `cd PyInstaller-3.1/bootloader`
+4. `sudo python ./waf configure --no-lsb all`
+
+**To use:**
+`python3 /usr/local/bin/pyinstaller/pyinstaller.py --arguments --onefile --noconsole /path/to/file`
