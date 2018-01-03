@@ -32,12 +32,11 @@
     * Languages
     * Python Guides
 
-**mkdocs:**
-1. `sudo pip3 install mkdocs`
-2. `sudo pip3 install mkdocs-material`
-3. `cd /usr/local/bin/Solar Pi/Docs`
-4. `mkdocs serve`
-5. Go to 127.0.0.1:8000
+**apache2:**
+1. `sudo apt-get install apache2`
+2. Move site to /var/www/html
+3. Change `Listen 80` in `/etc/apache2/ports.conf` to `Listen 127.0.0.1:80`
+4. When site changes, do `sudo service apache2 restart`
 
 **PyInstaller (only to build certain applications)**
 **To Install:**
