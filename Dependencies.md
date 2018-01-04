@@ -34,9 +34,17 @@
 
 **apache2:**
 1. `sudo apt-get install apache2`
-2. Move site to /var/www/html
-3. Change `Listen 80` in `/etc/apache2/ports.conf` to `Listen 127.0.0.1:80`
-4. When site changes, do `sudo service apache2 restart`
+2. Make folders in `/var/www/html` for each site
+3. Change `Listen 80` in `/etc/apache2/ports.conf` to `Listen 127.0.0.1:80`. Add `Listen 127.0.0.1:81` and `Listen 127.0.0.1:82`
+4. Open `/etc/apache2/sites-enabled/000-default.conf` and change `<VirtualHost *:80>` to `<VirtualHost 127.0.0.1:80>`
+5. Change `DocumentRoot` to `DocumentRoot /var/www/html/SiteName`
+6. Repeat and create for each site:
+```
+<VirtualHost 127.0.0.1:port>
+	DocumentRoot /var/www/html/sitename/
+</VirtualHost>
+```
+7. When site changes, do `sudo service apache2 restart`
 
 **PyInstaller (only to build certain applications)**
 **To Install:**
