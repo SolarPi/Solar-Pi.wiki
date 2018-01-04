@@ -25,13 +25,6 @@
 8. Launch xinput calibrator: `xinput_calibrator`
 9. Output to: `/usr/share/X11/xorg.conf.d/01-input.conf`
 
-**Main Menu Entries:**
-* Solar Pi Folder
-    * Solar Pi Welcome
-    * Start Programming
-    * Languages
-    * Python Guides
-
 **apache2:**
 1. `sudo apt-get install apache2`
 2. Make folders in `/var/www/html` for each site
