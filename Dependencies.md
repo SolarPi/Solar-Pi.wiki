@@ -13,6 +13,7 @@
 1. Florence launcher
 2. SPI launcher
 3. Solar Pi Welcome
+4. Battery Meter
 
 **Xinput Calibrator:**
 1. `sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev`
