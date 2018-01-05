@@ -40,7 +40,8 @@
 ```
 7. When site changes, do `sudo service apache2 restart`
 
-**PyInstaller (only to build certain applications)**
+**PyInstaller (only to build certain applications)** *Dev only*
+
 **To Install:**
 1. `wget https://github.com/pyinstaller/pyinstaller/releases/download/v3.1/PyInstaller-3.1.zip`
 2. `unzip PyInstaller-3.1.zip`
