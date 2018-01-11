@@ -1,4 +1,4 @@
-## Welcome to the Solar Pi Core wiki!
+## Welcome to the Solar Pi wiki!
 
 To install on an existing image:
 1. Ensure that all [dependencies](https://github.com/The-Sleepy-Penguin/Solar-Pi-Core/wiki/Dependencies) are fulfilled (ones marked *Dev only* are not necessary).
