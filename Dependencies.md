@@ -1,4 +1,9 @@
 # Dependencies
+**Raspberry Pi Interfaces (to be enabled):**
+1. SPI
+2. I2C
+3. VNC *Dev only*
+
 
 **Python Modules:**
 1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch)
