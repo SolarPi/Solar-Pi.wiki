@@ -49,4 +49,4 @@
 4. `sudo python ./waf configure --no-lsb all`
 
 **To use:**
-`python3 /usr/local/bin/pyinstaller/pyinstaller.py --arguments --onefile --noconsole /path/to/file`
+`python3 /usr/local/bin/pyinstaller/PyInstaller-3.1/pyinstaller.py --arguments --onefile --noconsole /path/to/file`
