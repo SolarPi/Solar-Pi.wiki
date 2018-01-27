@@ -6,8 +6,9 @@
 
 
 **Python Modules:**
-1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch)
-2. [ttkthemes](https://github.com/RedFantom/ttkthemes)
+1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar`)
+2. [ttkthemes](https://github.com/RedFantom/ttkthemes) (`sudo pip3 install ttkthemes`)
+3. Watchdog (`sudo pip3 install watchdog`)
 
 **Florence keyboard:**
 1. `sudo apt-get install florence`
@@ -19,6 +20,8 @@
 2. SPI launcher
 3. Solar Pi Welcome
 4. Battery Meter
+5. Ramdisk setup
+6. Power daemon
 
 **Xinput Calibrator:**
 1. `sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev`
