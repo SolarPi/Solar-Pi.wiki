@@ -6,9 +6,10 @@
 
 
 **Python Modules:**
-1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar`)
-2. [ttkthemes](https://github.com/RedFantom/ttkthemes) (`sudo pip3 install ttkthemes`)
-3. Watchdog (`sudo pip3 install watchdog`)
+1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar --upgrade`)
+2. [ttkthemes](https://github.com/RedFantom/ttkthemes) (`sudo pip3 install ttkthemes --upgrade`)
+3. Watchdog (`sudo pip3 install watchdog --upgrade`)
+4. Pillow (a Python 3 port of PIL) (`sudo pip3 install Pillow --upgrade`)
 
 **Florence keyboard:**
 1. `sudo apt-get install florence`
