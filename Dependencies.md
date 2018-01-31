@@ -47,6 +47,7 @@
 	DocumentRoot /var/www/html/sitename/
 </VirtualHost>
 ```
+*Note: you may want to change the path to Solar Pi docs to `/usr/local/bin/Solar Pi/docs/site` - if you are getting issues, look at [this](https://askubuntu.com/questions/413887/403-forbidden-after-changing-documentroot-directory-apache-2-4-6)*
 7. When site changes, do `sudo service apache2 restart`
 
 **PyInstaller (only to build certain applications)** *Dev only*
