@@ -7,7 +7,7 @@
 
 **Python Modules:**
 1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar --upgrade`)
-2. [ttkthemes](https://github.com/RedFantom/ttkthemes) (`sudo pip3 install ttkthemes --upgrade`)
+2. [ttkthemes](https://github.com/RedFantom/ttkthemes) (latest version doesn't seem to play nice...) (`sudo pip3 install ttkthemes==1.5.2`)
 3. Watchdog (`sudo pip3 install watchdog --upgrade`)
 4. Pillow (a Python 3 port of PIL) (`sudo pip3 install Pillow --upgrade`)
 
