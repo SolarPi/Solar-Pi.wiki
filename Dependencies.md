@@ -4,6 +4,9 @@
 2. I2C
 3. VNC *Dev only*
 
+**PICO UPS HAT:**
+1. Follow the instructions [here](https://github.com/modmypi/PiModules/wiki/UPS-PIco-Installation).
+
 
 **Python Modules:**
 1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar --upgrade`)
