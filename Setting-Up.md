@@ -1,4 +1,4 @@
-# Dependencies
+# Setting Up
 **Raspberry Pi Interfaces (to be enabled):**
 1. SPI
 2. I2C
