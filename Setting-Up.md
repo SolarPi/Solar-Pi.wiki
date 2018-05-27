@@ -81,3 +81,6 @@ Require all granted
 **Settings:** Allows you to change settings specific to your Solar Pi  
 **Languages:** Changes the display language of your Solar Pi  
 **Solar Pi Docs:** Find out even more about your Solar Pi  
+**Raspberry Pi Docs:** Learn more about the Raspberry Pi  
+**A Byte of Python:** A popular Ebook that'll help you learn Python  
+**Java Guide:** A guide that'll teach you all about Java
