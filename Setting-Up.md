@@ -65,9 +65,9 @@
 **To use:**
 `python3 /usr/local/bin/pyinstaller/PyInstaller-3.1/pyinstaller.py --arguments --onefile --noconsole /path/to/file`
 
-**Main Menu:**
-Welcome: Introduces you to your Solar Pi
-Start Coding: Helps you decide where to start coding
-Settings: Allows you to change settings specific to your Solar Pi
-Languages: Changes the display language of your Solar Pi
-Solar Pi Docs: Find out even more about your Solar Pi
+**Main Menu:**  
+**Welcome:** Introduces you to your Solar Pi  
+**Start Coding:** Helps you decide where to start coding  
+**Settings:** Allows you to change settings specific to your Solar Pi  
+**Languages:** Changes the display language of your Solar Pi  
+**Solar Pi Docs:** Find out even more about your Solar Pi  
