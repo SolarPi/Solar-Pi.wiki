@@ -19,6 +19,7 @@
 1. `sudo apt-get install florence`
 2. Enable SPI
 3. `sudo apt-get install at-spi2-core`
+4. Settings > Behaviour > Auto hide (checked)
 
 **Autorun files in `/home/pi/.config/autostart`:**
 1. Florence launcher
