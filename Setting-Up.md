@@ -7,6 +7,7 @@
 **PICO UPS HAT:**
 1. Follow the instructions [here](https://github.com/modmypi/PiModules/wiki/UPS-PIco-Installation).
 2. [PICO Repo](https://github.com/modmypi/PiModules)
+3. To ensure that the RPi stays on infinitely: `sudo i2cset -y 1 0x6b 0x1b 0xff`
 
 **Python Modules:**
 1. [appJar](appjar.info) (preferably [next_release](https://github.com/jarvisteach/appJar/tree/next_release) branch) (`sudo pip3 install appjar --upgrade`)
