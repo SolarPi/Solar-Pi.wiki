@@ -85,7 +85,7 @@ Require all granted
 **Solar Pi Docs:** Find out even more about your Solar Pi  
 **Raspberry Pi Docs:** Learn more about the Raspberry Pi  
 **A Byte of Python:** A popular Ebook that'll help you learn Python  
-**Java Guide:** A guide that'll teach you all about Java
+**Java Guide:** A guide that'll teach you Java
 
 **Splash Screen:**
 1. Replace `/usr/share/plymouth/themes/pix/splash.png` with Solar Pi splash screen
