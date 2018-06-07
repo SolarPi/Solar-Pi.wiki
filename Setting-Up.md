@@ -79,7 +79,7 @@ Require all granted
 
 **Main Menu:**  
 **Welcome:** Introduces you to your Solar Pi  
-**Start Coding:** Helps you decide where to start coding  
+**Start Coding:** Helps you start coding  
 **Settings:** Allows you to change settings specific to your Solar Pi  
 **Languages:** Changes the display language of your Solar Pi  
 **Solar Pi Docs:** Find out even more about your Solar Pi  
