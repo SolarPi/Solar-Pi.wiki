@@ -89,3 +89,6 @@ Require all granted
 
 **Splash Screen:**
 1. Replace `/usr/share/plymouth/themes/pix/splash.png` with Solar Pi splash screen
+
+**Fonts:**
+1. Download [Roboto](https://fonts.google.com/specimen/Roboto) and copy entire folder to `/usr/local/share/fonts`
