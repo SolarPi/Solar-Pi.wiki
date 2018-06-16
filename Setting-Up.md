@@ -92,3 +92,16 @@ Require all granted
 
 **Fonts:**
 1. Download [Roboto](https://fonts.google.com/specimen/Roboto) and copy entire folder to `/usr/local/share/fonts`
+
+**Moodle:**
+Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moodle/) - some packages like php have different names; below are the commands that work
+1. `sudo apt-get update`, `sudo apt-get upgrade`
+2. Install LAMP stack:
+3. `sudo apt-get install mysql-server mysql-client
+4. `sudo mysql -u root -p`
+5. `sudo apt-get install php`
+6. `sudo apt-get install php-mysql`
+7. `sudo apt-get install libapache2-mod-php`
+8. `sudo apt-get install php-curl`
+9. `sudo apt-get install php-gd`
+10. `sudo git clone -b MOODLE_23_STABLE git://git.moodle.org/moodle.git`
