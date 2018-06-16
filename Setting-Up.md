@@ -93,7 +93,7 @@ Require all granted
 **Fonts:**
 1. Download [Roboto](https://fonts.google.com/specimen/Roboto) and copy entire folder to `/usr/local/share/fonts`
 
-**Moodle:**
+**Moodle:**  
 Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moodle/) - some packages like php have different names; below are the commands that work
 1. `sudo apt-get update`, `sudo apt-get upgrade`
 2. Install LAMP stack:
