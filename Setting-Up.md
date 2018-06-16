@@ -97,7 +97,7 @@ Require all granted
 Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moodle/) - some packages like php have different names; below are the commands that work
 1. `sudo apt-get update`, `sudo apt-get upgrade`
 2. Install LAMP stack:
-3. `sudo apt-get install mysql-server mysql-client
+3. `sudo apt-get install mysql-server mysql-client`
 4. `sudo mysql -u root -p`
 5. `sudo apt-get install php`
 6. `sudo apt-get install php-mysql`
