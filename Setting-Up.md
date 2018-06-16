@@ -98,7 +98,6 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 1. `sudo apt-get update`, `sudo apt-get upgrade`
 2. Install LAMP stack:
 3. `sudo apt-get install mysql-server mysql-client`
-4. `sudo mysql -u root -p`
 5. `sudo apt-get install php`
 6. `sudo apt-get install php-mysql`
 7. `sudo apt-get install libapache2-mod-php`
@@ -110,6 +109,7 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 10. `sudo apt-get install php-soap`
 10. `sudo git clone -b MOODLE_35_STABLE git://git.moodle.org/moodle.git` - replace MOODLE_35_STABLE with the latest version
 11. Set up the Moodle database (instructions [here](https://docs.moodle.org/35/en/Create_Moodle_site_database)):
+4. `sudo mysql -u root -p`
 12. `CREATE DATABASE moodle;`
 13. `ALTER DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
 14. `GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDEX,ALTER ON moodle.* TO moodleuser@localhost IDENTIFIED BY 'yourpassword';` - replace moodleuser and yourpassword with a proper username and password
