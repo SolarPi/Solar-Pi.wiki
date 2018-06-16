@@ -114,11 +114,8 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 13. `ALTER DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
 14. `GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDEX,ALTER ON moodle.* TO moodleuser@localhost IDENTIFIED BY 'yourpassword';` - replace moodleuser and yourpassword with a proper username and password
 15. `quit`
-16. Create moodledata folder in /var/moodledata
-17. chmod 0777 /var/moodledata
-18. chown root /var/html/www/moodle
-19. cd /var/html/www/moodle/admin/cli
-20. sudo -u root /usr/bin/php install.php
-21. Run through installer
-22. Web address: http://localhost:40000
-23. If it fails, delete /var/www/html/moodle/config.php and try again
+16. Create moodledata folder in /var/www/html/moodledata
+17. Download latest stable from [here](https://download.moodle.org/releases/latest/)
+18. Unzip to `/var/www/html`
+19. Add to apache
+20. Go to site and follow installation instructions
