@@ -91,7 +91,7 @@ Require all granted
 1. Replace `/usr/share/plymouth/themes/pix/splash.png` with Solar Pi splash screen
 
 **Fonts:**
-1. Download [Roboto](https://fonts.google.com/specimen/Roboto) and copy entire folder to `/usr/local/share/fonts`
+1. Download [Roboto](https://fonts.google.com/specimen/Roboto) and [Dosis](https://fonts.google.com/specimen/Dosis) and copy the entire folder to `/usr/local/share/fonts`
 
 **Moodle:**  
 Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moodle/) - some packages like php have different names; below are the commands that work
