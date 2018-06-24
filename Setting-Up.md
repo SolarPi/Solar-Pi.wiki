@@ -121,7 +121,8 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 20. Go to site and follow installation instructions
 
 **Screensaver:**
-1. `sudo apt install mpv`
-2. `sudo apt install xscreensaver`
+1. `sudo apt-get update`
+2. `sudo apt-get install xscreensaver`
 3. `xscreensaver-demo`
-4. 
+4. Set it to blank screen, 5 mins
+5. Ensure `screensaver.sh` is set to start of startup
