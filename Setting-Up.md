@@ -125,4 +125,4 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 2. `sudo apt-get install xscreensaver`
 3. `xscreensaver-demo`
 4. Set it to blank screen, 5 mins
-5. Ensure `screensaver.sh` is set to start of startup
+5. Ensure `screensaver.sh` is set to start at startup
