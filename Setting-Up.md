@@ -119,3 +119,9 @@ Main instructions are found [here](https://blogs.sequoiainc.com/raspberry-pi-moo
 18. Unzip to `/var/www/html`
 19. Add to apache
 20. Go to site and follow installation instructions
+
+**Screensaver:**
+1. `sudo apt install mpv`
+2. `sudo apt install xscreensaver`
+3. `xscreensaver-demo`
+4. 
